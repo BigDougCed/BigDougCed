@@ -11,7 +11,7 @@
 
 IT professional with an **M.Sc. in Applied Computer Science** and hands-on experience in **1st and 2nd-level support** and **system administration**: Active Directory, Windows and Linux servers, VMware and Hyper-V, DNS, with tickets tracked in Jira. I'm currently training as an **IT Support Specialist (IHK)**.
 
-This GitHub is my lab portfolio. In it I build and document the IT of a small fictional company, *NordLicht Handel GmbH* (25 staff), end to end: from the first domain controller to a major incident review.
+This GitHub is my lab portfolio. In it I build and document the IT of a small fictional company, *Northwind Handel GmbH* (25 staff), end to end: from the first domain controller to a major incident review.
 
 > [!NOTE]
 > **Kurzfassung (DE):** IT-Fachkraft (M.Sc. Angewandte Informatik) mit Erfahrung im 1st-/2nd-Level-Support und in der Systemadministration. Hier dokumentiere ich praxisnahe Laborprojekte zu Active Directory, Microsoft 365, Intune, PowerShell, Netzwerk, Linux und IT-Service-Management. Deutsch C1 · Englisch C2 · verfügbar ab sofort.
@@ -41,7 +41,7 @@ flowchart LR
 
 | | Project | What it shows | Stack |
 |:-:|---|---|---|
-| **01** | [**Homelab Build**](https://github.com/BigDougCed/01-homelab-build) | Hyper-V lab: Windows Server 2022 DC (AD DS, DNS, DHCP), Windows 11 clients, Ubuntu, built by script | Hyper-V · PowerShell |
+| **01** | [**Homelab Build**](https://github.com/BigDougCed/01-homelab-build) | Hyper-V lab: Windows Server 2022 + Windows 11 Enterprise (vTPM), built with PowerShell; domain controller next | Hyper-V · PowerShell |
 | **02** | [**Active Directory & Group Policy**](https://github.com/BigDougCed/02-active-directory-gpo) | OU design, AGDLP permissions, file shares, 8 documented GPOs | AD · GPO · NTFS |
 | **03** | [**PowerShell AD Automation**](https://github.com/BigDougCed/03-powershell-ad-automation) | Joiner/mover/leaver automation, client diagnostics, inventory, access review (GDPR), help desk menu, 33 Pester tests + CI | PowerShell · Pester |
 | **04** | [**Microsoft 365 & Entra ID**](https://github.com/BigDougCed/04-m365-entra-id) | Group-based licensing, MFA, Conditional Access baseline, Exchange Online, Graph scripts | Entra ID · Graph |
