@@ -2,7 +2,8 @@
 
 <p align="center">
   <a href="mailto:info.cedricahiato@gmail.com"><img src="https://img.shields.io/badge/E--Mail-info.cedricahiato%40gmail.com-0B1F3A?style=flat-square&logo=gmail&logoColor=white" alt="E-Mail"></a>
-  <!-- TODO: add your LinkedIn: <a href="https://www.linkedin.com/in/YOUR-PROFILE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> -->
+  <a href="https://theahiato.de"><img src="https://img.shields.io/badge/Website-theahiato.de-5FB3FF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website theahiato.de"></a>
+  <a href="https://www.linkedin.com/in/cedric-kofi-ahiato-b0454a420"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Location-Erfurt%2C_Germany-123B6D?style=flat-square&logo=googlemaps&logoColor=white" alt="Erfurt, Germany">
   <img src="https://img.shields.io/badge/Available-immediately-2E7D32?style=flat-square" alt="Available immediately">
 </p>
