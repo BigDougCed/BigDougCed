@@ -73,7 +73,7 @@ flowchart LR
 |---|---|---|
 | 2026 – 2027 | IT Support Specialist (IHK), training | Syntax Institut GmbH |
 | 2024 – 2025 | Student event coordinator, IT user support | Hochschule Schmalkalden |
-| 2020 – 2025 | M.Sc. Applied Computer Science | Hochschule Schmalkalden |
+| 2020 – 2025 | MSc. Applied Computer Science | Hochschule Schmalkalden |
 | 2017 – 2018 | System Administrator (1st/2nd level, AD, Windows/Linux servers, VMware) | Inpath Technologies, Accra |
 | 2015 – 2017 | Tech Support | National Service Secretariat, Accra |
 
