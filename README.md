@@ -10,7 +10,7 @@
 
 ## About me
 
-IT professional with an **M.Sc. in Applied Computer Science** and hands-on experience in **1st and 2nd-level support** and **system administration**: Active Directory, Windows and Linux servers, VMware and Hyper-V, DNS, with tickets tracked in Jira. I'm currently training as an **IT Support Specialist (IHK)**.
+IT professional with an **MSc. in Applied Computer Science** and hands-on experience in **1st and 2nd-level support** and **system administration**: Active Directory, Windows and Linux servers, VMware and Hyper-V, DNS, with tickets tracked in Jira. I'm currently training as an **IT Support Specialist (IHK)**.
 
 This GitHub is my lab portfolio. In it I build and document the IT of a small fictional company, *Northwind Handel GmbH* (25 staff), end to end: from the first domain controller to a major incident review.
 
