@@ -40,18 +40,20 @@ flowchart LR
     style P10 fill:#B42318,stroke:#F04438,color:#fff
 ```
 
-| | Project | What it shows | Stack |
-|:-:|---|---|---|
-| **01** | [**Homelab Build**](https://github.com/BigDougCed/01-homelab-build) | Hyper-V lab: Windows Server 2022 + Windows 11 Enterprise (vTPM), built with PowerShell; domain controller next | Hyper-V · PowerShell |
-| **02** | [**Active Directory & Group Policy**](https://github.com/BigDougCed/02-active-directory-gpo) | OU design, AGDLP permissions, file shares, 8 documented GPOs | AD · GPO · NTFS |
-| **03** | [**PowerShell AD Automation**](https://github.com/BigDougCed/03-powershell-ad-automation) | Joiner/mover/leaver automation, client diagnostics, inventory, access review (GDPR), help desk menu, 33 Pester tests + CI | PowerShell · Pester |
-| **04** | [**Microsoft 365 & Entra ID**](https://github.com/BigDougCed/04-m365-entra-id) | Group-based licensing, MFA, Conditional Access baseline, Exchange Online, Graph scripts | Entra ID · Graph |
-| **05** | [**Intune Endpoint Management**](https://github.com/BigDougCed/05-intune-endpoint-management) | Compliance, BitLocker, update rings, Win32 app packaging, remediations, Autopilot | Intune · Autopilot |
-| **06** | [**Help Desk Ticketing**](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) | Zammad with SLAs P1–P4 and **15 fully documented tickets** (DE/EN communication) | Zammad · ITIL |
-| **07** | [**IT Knowledge Base**](https://github.com/BigDougCed/07-it-knowledge-base) | 7 German end-user guides, 3 English technician runbooks | Technical writing |
-| **08** | [**Network Lab**](https://github.com/BigDougCed/08-network-lab-packet-tracer) | VLANs, inter-VLAN routing, DHCP, NAT, ACLs, port security, troubleshooting scenarios | Cisco IOS |
-| **09** | [**Linux, Monitoring & Backup**](https://github.com/BigDougCed/09-linux-monitoring-backup) | Server hardening, Uptime Kuma alerting, restic 3-2-1 backups with restore tests | Ubuntu · Bash · Docker |
-| **10** | [**Major Incident Capstone**](https://github.com/BigDougCed/10-major-incident-capstone) | P1 outage with two root causes: timeline, status updates, post-incident review | ITIL · AD · Kerberos |
+| | Project | What it shows | Stack | Status |
+|:-:|---|---|---|:-:|
+| **01** | [**Homelab Build**](https://github.com/BigDougCed/01-homelab-build) | Hyper-V lab built with PowerShell: domain controller (AD DS, DNS, DHCP) on Windows Server 2022 + domain-joined Windows 11 client | Hyper-V · PowerShell | ✅ Done |
+| **02** | [**Active Directory & Group Policy**](https://github.com/BigDougCed/02-active-directory-gpo) | OU design, AGDLP permissions, file shares, 8 documented GPOs | AD · GPO · NTFS | ✅ Done |
+| **03** | [**PowerShell AD Automation**](https://github.com/BigDougCed/03-powershell-ad-automation) | Joiner/mover/leaver automation, client diagnostics, inventory, access review (GDPR), help desk menu, 33 Pester tests + CI | PowerShell · Pester | ✅ Done |
+| **04** | [**Microsoft 365 & Entra ID**](https://github.com/BigDougCed/04-m365-entra-id) | Group-based licensing, MFA, Conditional Access baseline, Exchange Online, Graph scripts | Entra ID · Graph | 🚧 In progress |
+| **05** | [**Intune Endpoint Management**](https://github.com/BigDougCed/05-intune-endpoint-management) | Compliance, BitLocker, update rings, Win32 app packaging, remediations, Autopilot | Intune · Autopilot | ⏳ Planned |
+| **06** | [**Help Desk Ticketing**](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) | Zammad with SLAs P1–P4 and **15 fully documented tickets** (DE/EN communication) | Zammad · ITIL | ✅ Done |
+| **07** | [**IT Knowledge Base**](https://github.com/BigDougCed/07-it-knowledge-base) | 7 German end-user guides (public) and 3 English runbooks (internal) in a Zammad knowledge base, used in ticket replies | Technical writing | ✅ Done |
+| **08** | [**Network Lab**](https://github.com/BigDougCed/08-network-lab-packet-tracer) | VLANs, inter-VLAN routing, DHCP, NAT, ACLs, port security, troubleshooting scenarios | Cisco IOS | ✅ Done |
+| **09** | [**Linux, Monitoring & Backup**](https://github.com/BigDougCed/09-linux-monitoring-backup) | Server hardening, Uptime Kuma alerting, restic 3-2-1 backups with restore tests | Ubuntu · Bash · Docker | ⏳ Planned |
+| **10** | [**Major Incident Capstone**](https://github.com/BigDougCed/10-major-incident-capstone) | P1 outage with two root causes: timeline, status updates, post-incident review | ITIL · AD · Kerberos | ⏳ Planned |
+
+✅ built and tested in my lab, with screenshots · 🚧 in progress · ⏳ planned (Dec 2026 – Jan 2027)
 
 ## Skills
 
@@ -65,7 +67,7 @@ flowchart LR
 <img src="https://img.shields.io/badge/VMware_vSphere-607078?style=flat-square&logo=vmware&logoColor=white" alt="VMware"> <img src="https://img.shields.io/badge/Hyper--V-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Hyper-V"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu"> <img src="https://img.shields.io/badge/RHEL%2FCentOS-EE0000?style=flat-square&logo=redhat&logoColor=white" alt="RHEL"> <img src="https://img.shields.io/badge/TCP%2FIP_·_DNS_·_DHCP-123B6D?style=flat-square" alt="Networking"> <img src="https://img.shields.io/badge/Cisco_IOS-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 
 **Scripting, data & cloud**<br>
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"> <img src="https://img.shields.io/badge/Git_%26_GitHub_Actions-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure"> <img src="https://img.shields.io/badge/Git_%26_GitHub_Actions-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 
 ## Experience at a glance
 
