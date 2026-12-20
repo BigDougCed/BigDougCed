@@ -53,7 +53,7 @@ flowchart LR
 | **09** | [**Linux, Monitoring & Backup**](https://github.com/BigDougCed/09-linux-monitoring-backup) | Server hardening, Uptime Kuma alerting, restic 3-2-1 backups with restore tests | Ubuntu · Bash · Docker | ⏳ Planned |
 | **10** | [**Major Incident Capstone**](https://github.com/BigDougCed/10-major-incident-capstone) | P1 outage with two root causes: timeline, status updates, post-incident review | ITIL · AD · Kerberos | ⏳ Planned |
 
-✅ built and tested in my lab, with screenshots · 🚧 in progress · ⏳ planned (Dec 2026 – Jan 2027)
+✅ built and tested in my lab, with screenshots · 🚧 in progress · ⏳ planned (by end of December 2026)
 
 ## Skills
 
